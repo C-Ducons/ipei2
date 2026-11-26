@@ -31,7 +31,7 @@ NewTrify es una app móvil (iOS y Android) de alimentación saludable que combin
 | --------------------------- | ------- | ------- | ------- |
 | **Nombre y apellidos**      | Anas Bellahcene | Carlos Ducons | Jose Miguel Cenoz |
 | **Formación**               | Técnico Superior en Desarrollo de Aplicaciones Web (2º DAW) en el I.E.S. Enrique Tierno Galván, Parla. | 2º DAW en el I.E.S. Enrique Tierno Galván, Parla. _[Añadir formación en cocina]_ | 2º DAW en el I.E.S. Enrique Tierno Galván, Parla. _[Añadir formación en nutrición: Grado en Nutrición Humana y Dietética]_ |
-| **Experiencia profesional** | _[Prácticas o proyectos del ciclo]_ | _[Trabajos, prácticas, becas…]_ | _[Trabajos, prácticas, becas…]_ |
+| **Experiencia profesional** | Proyectos del ciclo de DAW: desarrollo de aplicaciones web, bases de datos y diseño de interfaces. | _[Trabajos, prácticas, becas…]_ | _[Trabajos, prácticas, becas…]_ |
 | **Aporta a la empresa**     | Desarrollo y soporte técnico de la app, marketing digital y redes sociales. | Recetas, cocina y adaptación de platos a alergias e intolerancias. | Nutrición, dietas y supervisión de los consejos de la IA. |
 
 ### 1.3. Protección legal
@@ -46,9 +46,9 @@ Al principio el proyecto se llamaba *Nutrify*, pero al buscarlo vimos que ya exi
 
 ### 1.4. Localización y DAFO
 
-**Ubicación:** oficina pequeña en el **centro de Parla (Madrid)**, cerca de la estación de Cercanías Parla (línea C-4) y del tranvía.
+**Ubicación:** oficina pequeña en la **Calle Real, en el centro de Parla (Madrid)**, junto a la parada de tranvía **Parla Centro – Bulevar Norte** y a pocos minutos a pie de la estación de Cercanías Parla (línea C-4).
 
-> 📍 _Adjuntar aquí una captura de Google Maps de la zona con la oficina marcada._
+![Mapa](Mapa_Parla_NewTrify.png) 
 
 **¿Por qué este sitio?**
 
@@ -202,17 +202,22 @@ Una marca cercana, joven, sana, moderna y de confianza. Comer bien es fácil y a
 
 Cada socio es responsable de un área y recibe los casos complejos de ese tema que la IA le deriva.
 
-| Socio | Puesto | Tareas |
-| ----- | ------ | ------ |
-| **Anas Bellahcene** | Responsable técnico y de marketing | Desarrollar y mantener la app, los servidores y la IA. Atender los problemas técnicos que deriva la IA (fallos, pagos, cuentas). Gestionar las redes sociales, los influencers y los anuncios. |
-| **Carlos Ducons** | Chef, responsable de cocina | Crear las recetas y validar las adaptaciones a alergias e intolerancias que propone la IA. Atender las dudas de cocina complejas. Protagonizar los vídeos de recetas. |
-| **Jose Miguel Cenoz** | Nutricionista, responsable de dietas | Diseñar los planes por objetivo, validar las respuestas de nutrición que guarda la IA y atender los casos delicados (enfermedades, embarazo, trastornos alimentarios). Dar charlas en institutos y universidades. |
+| Socio | Puesto | Tareas | Formación y experiencia requerida |
+| ----- | ------ | ------ | --------------------------------- |
+| **Anas Bellahcene** | Responsable técnico y de marketing | Desarrollar y mantener la app, los servidores y la IA. Atender los problemas técnicos que deriva la IA (fallos, pagos, cuentas). Gestionar las redes sociales, los influencers y los anuncios. | CFGS en Desarrollo de Aplicaciones Web o Multiplataforma (DAW/DAM). Experiencia en desarrollo de apps y webs, bases de datos y uso de APIs de IA. Se valora experiencia en marketing digital y redes sociales. |
+| **Carlos Ducons** | Chef, responsable de cocina | Crear las recetas y validar las adaptaciones a alergias e intolerancias que propone la IA. Atender las dudas de cocina complejas. Protagonizar los vídeos de recetas. | Formación en cocina (CFGS en Dirección de Cocina o similar) y certificado de manipulador de alimentos. Conocimiento de los 14 alérgenos y de la cocina sin gluten, sin lactosa, vegetariana y vegana. Experiencia en cocina y facilidad para hablar ante la cámara. |
+| **Jose Miguel Cenoz** | Nutricionista, responsable de dietas | Diseñar los planes por objetivo, validar las respuestas de nutrición que guarda la IA y atender los casos delicados (enfermedades, embarazo, trastornos alimentarios). Dar charlas en institutos y universidades. | Grado en Nutrición Humana y Dietética (obligatorio, al ser una profesión sanitaria regulada) y colegiación. Se valora experiencia en consulta, nutrición deportiva y alergias e intolerancias. |
 
 **Gestión y administración:** la contabilidad, las nóminas y los impuestos los lleva una gestoría externa. Las decisiones del día a día se toman entre los tres socios.
 
-**Sueldos:** para reducir el riesgo, **los socios no cobran sueldo hasta llegar a 500 suscriptores premium**. A partir de ahí, cobran 1.000 € al mes cada uno.
+**Sueldos:** para reducir el riesgo, **los socios no cobran sueldo hasta llegar a 1.000 suscriptores premium**, que es el punto en el que la empresa puede pagar los sueldos sin perder dinero (ver apartado 6). A partir de ahí, cobran 1.000 € al mes cada uno.
 
-**Puestos de trabajo contratados:** al principio, ninguno. Cuando la app crezca, contrataremos primero un segundo nutricionista y después un desarrollador.
+**Puestos de trabajo contratados:** al principio, ninguno. Cuando la app crezca, contrataremos:
+
+| Puesto | Cuándo | Tareas | Formación y experiencia requerida |
+| ------ | ------ | ------ | --------------------------------- |
+| **Segundo nutricionista** (media jornada) | Al superar los 2.000 suscriptores premium | Atender los casos de nutrición que deriva la IA, validar respuestas nuevas y cubrir las ausencias del socio nutricionista. | Grado en Nutrición Humana y Dietética y colegiación. Al menos 1 año de experiencia; se valora nutrición deportiva y trato con jóvenes. |
+| **Desarrollador de apps** | Al superar los 4.000 suscriptores premium | Mejorar la app, corregir fallos, mantener los servidores y atender el soporte técnico. | CFGS DAM o DAW, o Grado en Ingeniería Informática. Experiencia en desarrollo móvil (iOS y Android) y en bases de datos. |
 
 **Servicios externos:**
 
@@ -271,7 +276,7 @@ Muchos de estos trámites se pueden hacer online a través del **CIRCE** (Centro
 | Seguro de responsabilidad civil y profesional | 60 € |
 | Licencias de software y herramientas | 60 € |
 | **Total costes fijos (primer año, sin sueldos)** | **1.830 €/mes** |
-| Sueldos de los socios (a partir de 500 suscriptores) | + 3.000 € |
+| Sueldos de los socios (a partir de 1.000 suscriptores) | + 3.000 € |
 | **Total costes fijos (con sueldos)** | **4.830 €/mes** |
 
 ### Costes variables (por cada suscriptor premium)
@@ -287,7 +292,7 @@ Muchos de estos trámites se pueden hacer online a través del **CIRCE** (Centro
 **Punto de equilibrio:**
 
 - **Sin sueldos:** 1.830 € ÷ 4,80 € ≈ **380 suscriptores premium** para cubrir todos los gastos.
-- **Con sueldos:** 4.830 € ÷ 4,80 € ≈ **1.000 suscriptores premium** para que, además, los tres socios cobren.
+- **Con sueldos:** 4.830 € ÷ 4,80 € ≈ **1.000 suscriptores premium** para que, además, los tres socios cobren. Por eso los sueldos empiezan a pagarse al llegar a esa cifra.
 
 ### Plan de inversión inicial
 
@@ -302,7 +307,7 @@ Muchos de estos trámites se pueden hacer online a través del **CIRCE** (Centro
 | Configuración y pruebas de la IA durante el desarrollo | 500 € |
 | Registro de marca y nombre comercial en la OEPM | 400 € |
 | Cuentas de desarrollador (Apple y Google) | 125 € |
-| Fondo de maniobra (unos 5 meses de costes fijos sin sueldos) | 9.875 € |
+| Fondo de maniobra (algo más de 5 meses de costes fijos sin sueldos) | 9.875 € |
 | **Total inversión inicial** | **17.000 €** |
 
 Los socios usan sus propios portátiles, y la app, su diseño y la IA los desarrollan ellos mismos, por eso no hay coste de equipos ni de programación externa.
@@ -326,6 +331,14 @@ Además, nos beneficiamos de la **tarifa plana de autónomos** (80 €/mes el pr
 
 ## 8. Informe de sostenibilidad
 
+### 8.1. Diagnóstico de partida
+
+- **Impacto ambiental:** al ser una app, el impacto es bajo. Los principales consumos son la electricidad de la oficina y de la cocina de pruebas, los servidores y la IA en la nube, y los alimentos usados para crear y grabar las recetas.
+- **Impacto social:** es la parte más importante de NewTrify. La app influye directamente en lo que come la gente, así que tenemos la responsabilidad de dar información fiable y segura, sobre todo a personas con alergias o enfermedades.
+- **Impacto económico:** empresa pequeña, creada por jóvenes de Parla, que quiere generar empleo local cuando crezca.
+
+### 8.2. ODS y acciones
+
 NewTrify contribuye a estos **Objetivos de Desarrollo Sostenible (ODS)** de la Agenda 2030:
 
 | ODS | Acciones de NewTrify |
@@ -336,7 +349,19 @@ NewTrify contribuye a estos **Objetivos de Desarrollo Sostenible (ODS)** de la A
 | **ODS 9 – Industria, innovación e infraestructura** | Uso responsable de la inteligencia artificial en el sector de la alimentación, siempre supervisada por profesionales. |
 | **ODS 13 – Acción por el clima** | Oficina con iluminación LED y equipos de bajo consumo. Teletrabajo parcial y uso de transporte público para reducir emisiones. Servidores en proveedores que usan energía renovable. |
 
-_[Añadir aquí el informe completo realizado en el módulo de Sostenibilidad.]_
+### 8.3. Metas e indicadores
+
+| ODS | Meta para el primer año | Cómo lo medimos | Responsable |
+| --- | ----------------------- | --------------- | ----------- |
+| ODS 3 | 100 % de las recetas adaptadas revisadas por el chef y 100 % de los casos de salud delicados atendidos por el nutricionista. | Registro de revisiones y de casos derivados por la IA. | Carlos Ducons y Jose Miguel Cenoz |
+| ODS 12 | Al menos 30 recetas de aprovechamiento y un 20 % de recetas con productos de temporada. Los alimentos de las grabaciones se consumen o se donan, nunca se tiran. | Recuento de recetas en la app y registro de la cocina de pruebas. | Carlos Ducons |
+| ODS 8 | Primer contrato estable (segundo nutricionista) en cuanto se alcancen los 2.000 suscriptores. | Número de contratos y tipo de contrato. | Los tres socios |
+| ODS 9 | 0 recetas o consejos de salud publicados sin revisión humana. Aviso claro al usuario de que habla con una IA. | Revisión mensual de las respuestas guardadas en la base de conocimiento. | Anas Bellahcene |
+| ODS 13 | Reducir un 10 % el consumo eléctrico de la oficina respecto a los primeros meses. Ir a la oficina en transporte público o a pie. | Facturas de la luz y registro de desplazamientos. | Los tres socios |
+
+### 8.4. Conclusión
+
+La sostenibilidad forma parte del propio producto: ayudar a la gente a comer mejor (ODS 3) y a desperdiciar menos comida (ODS 12) es justo lo que hace la app. Cada año revisaremos estas metas y añadiremos nuevas acciones a medida que la empresa crezca.
 
 ---
 

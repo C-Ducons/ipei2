@@ -91,7 +91,8 @@ Al principio el proyecto se llamaba *Nutrify*, pero al buscarlo vimos que ya exi
     - **Naranja (#FF9800):** energía, apetito y alegría.
 - **Estilo:** plano y minimalista, para que se vea bien como icono de app en el móvil.
 
-> 🖼️ _Insertar aquí el logo generado._
+![Logo](logo.jpg)
+
 
 ---
 
